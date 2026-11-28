@@ -1342,3 +1342,162 @@ function removeRTXSec(){
     showNvidiaModelSec.classList.remove("active")
     showNvidiaVRAMSec.classList.remove("active")
 }
+
+//Nvidia GTX Model num sec
+
+const showNvidiaGTXMNSec = document.getElementById("nvidia-GTX-Model-choose")
+
+//getting all gtx gen btn
+
+const allGTXGenBtn = document.querySelectorAll("#nvidia-GTX-Gen-choose .btns")
+
+allGTXGenBtn.forEach((Btn) => {
+    Btn.addEventListener("click", (event) => {
+
+        if(showNvidiaGTXMNSec.classList.contains("active")){
+        
+            showNvidiaGTXMNSec.classList.toggle("active")
+        
+            setTimeout(() => {
+                showNvidiaGTXMNSec.classList.toggle("active")
+            }, 100);
+        } else {
+            showNvidiaGTXMNSec.classList.toggle("active")
+        }
+
+        if(event.target.id === "nvidiaGTX10Gen"){
+            allGTXGenBtn[1].classList.remove("active")
+            allGTXGenBtn[0].classList.add("active")
+
+            allGTXMNCard.forEach((activate) => {
+                activate.classList.add("active")
+            })
+            for(let i = 7 ; i <= allGTXMNCard.length ; i++ ){
+                allGTXMNCard[i].classList.remove("active")
+            } 
+        }
+
+        if(event.target.id === "nvidiaGTX16Gen"){
+            allGTXGenBtn[0].classList.remove("active")
+            allGTXGenBtn[1].classList.add("active")
+
+            allGTXMNCard.forEach((deActi) => {
+                deActi.classList.remove("active")
+            })
+            allGTXMNCard[9].classList.add("active")
+            allGTXMNCard[0].classList.add("active")
+            allGTXMNCard[7].classList.add("active")
+            allGTXMNCard[8].classList.add("active")
+            allGTXMNCard[2].classList.add("active")
+            allGTXMNCard[10].classList.add("active")
+        }
+
+    })
+})
+
+//getting all nvidia gtx mn card
+
+const allGTXMNCard = document.querySelectorAll("#nvidia-GTX-Model-choose .card")
+
+//getting all nvidia gtx mn card
+
+const allGTXMNBtn = document.querySelectorAll("#nvidia-GTX-Model-choose .btns")
+
+//to show GTX VRAM
+
+const showGTXVramSec = document.getElementById("nvidia-GTX-Vram-choose")
+
+allGTXMNBtn.forEach((Btn) => {
+    Btn.addEventListener("click", (event) => {
+
+        if(showGTXVramSec.classList.contains("active")){
+        
+            showGTXVramSec.classList.toggle("active")
+        
+            setTimeout(() => {
+                showGTXVramSec.classList.toggle("active")
+            }, 100);
+        } else {
+            showGTXVramSec.classList.toggle("active")
+        }
+
+        if(event.target.id === "nvidiaGTXMD50Btn"){
+            allGTXMNBtn.forEach((deAct) => {
+                deAct.classList.remove("active")
+            })
+            allGTXMNBtn[0].classList.add("active")
+        }
+
+        if(event.target.id === "nvidiaGTXMD50TiBtn"){
+            allGTXMNBtn.forEach((deAct) => {
+                deAct.classList.remove("active")
+            })
+            allGTXMNBtn[1].classList.add("active")
+        }
+
+        if(event.target.id === "nvidiaGTXMD60Btn"){
+            allGTXMNBtn.forEach((deAct) => {
+                deAct.classList.remove("active")
+            })
+            allGTXMNBtn[2].classList.add("active")
+        }
+
+        if(event.target.id === "nvidiaGTXMD70Btn"){
+            allGTXMNBtn.forEach((deAct) => {
+                deAct.classList.remove("active")
+            })
+            allGTXMNBtn[3].classList.add("active")
+        }
+
+        if(event.target.id === "nvidiaGTXMD70TiBtn"){
+            allGTXMNBtn.forEach((deAct) => {
+                deAct.classList.remove("active")
+            })
+            allGTXMNBtn[4].classList.add("active")
+        }
+
+        if(event.target.id === "nvidiaGTXMD80Btn"){
+            allGTXMNBtn.forEach((deAct) => {
+                deAct.classList.remove("active")
+            })
+            allGTXMNBtn[5].classList.add("active")
+        }
+
+        if(event.target.id === "nvidiaGTXMD80TiBtn"){
+            allGTXMNBtn.forEach((deAct) => {
+                deAct.classList.remove("active")
+            })
+            allGTXMNBtn[6].classList.add("active")
+        }
+
+        if(event.target.id === "nvidiaGTXMD30Btn"){
+            allGTXMNBtn.forEach((deAct) => {
+                deAct.classList.remove("active")
+            })
+            allGTXMNBtn[7].classList.add("active")
+        }
+
+        if(event.target.id === "nvidiaGTXMD50SuBtn"){
+            allGTXMNBtn.forEach((deAct) => {
+                deAct.classList.remove("active")
+            })
+            allGTXMNBtn[8].classList.add("active")
+        }
+
+        if(event.target.id === "nvidiaGTXMD60SuBtn"){
+            allGTXMNBtn.forEach((deAct) => {
+                deAct.classList.remove("active")
+            })
+            allGTXMNBtn[9].classList.add("active")
+        }
+
+        if(event.target.id === "nvidiaGTXMD60TiBtn"){
+            allGTXMNBtn.forEach((deAct) => {
+                deAct.classList.remove("active")
+            })
+            allGTXMNBtn[10].classList.add("active")
+        }
+
+    })
+})
+
