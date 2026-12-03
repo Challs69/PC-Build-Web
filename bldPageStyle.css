@@ -208,11 +208,11 @@ h2 span{
     transform: translateY(100px);
 
     transition: /*opacity 0.3s ease,*/
-                transform 0.3s ease,
-                visibility 0.3s ease,
-                max-width 0.4s ease,
-                max-height 0.4s ease,
-                position 0.3s ease;
+                transform 0.2s ease,
+                visibility 0.2s ease,
+                max-width 0.2s ease,
+                max-height 0.2s ease,
+                position 0.2s ease;
 }
 
 .sub-sections.active{
@@ -254,7 +254,7 @@ h2 span{
     box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
     justify-content: center;
     align-items: center;
-}
+} 
 
 .parts-container{
     display: flex;
@@ -382,4 +382,28 @@ h2 span{
 
 #moth-chipset-choose .card{
     align-items: center;
+}
+
+#ram-speed-choose .card.active{
+    position: relative;
+    opacity: 1;
+    visibility: visible;
+}
+
+#ram-speed-choose .card{
+    position: absolute;
+    opacity: 0;
+    visibility: hidden;
+}
+
+#ram-capacity-choose .card{
+    position: absolute;
+    opacity: 0;
+    visibility: hidden;
+}
+
+#ram-capacity-choose .card.active{
+    position: relative;
+    opacity: 1;
+    visibility: visible;
 }

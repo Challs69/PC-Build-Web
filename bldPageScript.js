@@ -1052,6 +1052,8 @@ allNvidiaGenBtn.forEach((allNvidiaGenBtnX) => {
 
     allNvidiaGenBtnX.addEventListener("click" , (event) => {
 
+        showNvidiaVRAMSec.classList.remove("active")
+
         if(showNvidiaModelSec.classList.contains("active")){
         
             showNvidiaModelSec.classList.toggle("active")
@@ -1296,6 +1298,10 @@ allNvidiaBrandBtn.forEach((btn) => {
     btn.addEventListener("click" , (event) => {
         if(event.target.id === "nvidiaRTXBtn"){
 
+            showNvidiaGTXGenSec.classList.remove("active")
+            showNvidiaGTXMNSec.classList.remove("active")
+            showGTXVramSec.classList.remove("active")
+
             if(showNvidiaGenSec.classList.contains("active")){
         
                 showNvidiaGenSec.classList.toggle("active")
@@ -1512,6 +1518,10 @@ allMothSokBtn.forEach((btn) => {
 
     btn.addEventListener("click" , (event) => {
 
+        showMothSSDSec.classList.remove("active")
+        showMothRAMSec.classList.remove("active")
+        showFormSec.classList.remove("active")
+
         if(showChipSec.classList.contains("active")){
         
             showChipSec.classList.toggle("active")
@@ -1522,6 +1532,50 @@ allMothSokBtn.forEach((btn) => {
         } else {
             showChipSec.classList.toggle("active")
         }
+
+        if(event.target.id === "mothSokintel17Btn"){
+            allMothSokBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothSokBtn[0].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "mothSokintel18Btn"){
+            allMothSokBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothSokBtn[1].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "mothSokAm4Btn"){
+            allMothSokBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothSokBtn[2].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "mothSokAm5Btn"){
+            allMothSokBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothSokBtn[3].classList.add("active")
+            })
+        }
+
+        allMothChipBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
+
+        allMothFormBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
+
+        allMothRAMBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
+
+        allMothStorBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
 
     })
 
@@ -1537,6 +1591,10 @@ allMothChipBtn.forEach((btn) => {
 
     btn.addEventListener("click" , (event) => {
 
+        showMothSSDSec.classList.remove("active")
+        showMothRAMSec.classList.remove("active")
+
+
         if(showFormSec.classList.contains("active")){
         
             showFormSec.classList.toggle("active")
@@ -1547,6 +1605,60 @@ allMothChipBtn.forEach((btn) => {
         } else {
             showFormSec.classList.toggle("active")
         }
+
+        if(event.target.id === "mothChipIntelHBtn"){
+            allMothChipBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothChipBtn[0].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "mothChipIntelBBtn"){
+            allMothChipBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothChipBtn[1].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "mothChipIntelZBtn"){
+            allMothChipBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothChipBtn[2].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "mothChipAmdABtn"){
+            allMothChipBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothChipBtn[3].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "mothChipAmdBBtn"){
+            allMothChipBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothChipBtn[4].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "mothChipIntelZBtn"){
+            allMothChipBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothChipBtn[5].classList.add("active")
+            })
+        }
+
+        allMothFormBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
+
+        allMothRAMBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
+
+        allMothStorBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
 
     })
 
@@ -1562,6 +1674,8 @@ allMothFormBtn.forEach((btn) => {
 
     btn.addEventListener("click" , (event) => {
 
+        showMothSSDSec.classList.remove("active")
+
         if(showMothRAMSec.classList.contains("active")){
         
             showMothRAMSec.classList.toggle("active")
@@ -1572,6 +1686,31 @@ allMothFormBtn.forEach((btn) => {
         } else {
             showMothRAMSec.classList.toggle("active")
         }
+
+        if(event.target.id === "mothFormATXBtn"){
+            allMothFormBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothFormBtn[0].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "mothFormMrATXBtn"){
+            allMothFormBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothFormBtn[1].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "mothFormMiATXBtn"){
+            allMothFormBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothFormBtn[2].classList.add("active")
+            })
+        }
+
+        allMothRAMBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
 
     })
 
@@ -1598,6 +1737,24 @@ allMothRAMBtn.forEach((btn) => {
             showMothSSDSec.classList.toggle("active")
         }
 
+        if(event.target.id === "mothDDR4Btn"){
+            allMothRAMBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothRAMBtn[0].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "mothDDR5Btn"){
+            allMothRAMBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothRAMBtn[1].classList.add("active")
+            })
+        }
+
+        allMothStorBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
+
     })
 
 })
@@ -1610,9 +1767,16 @@ const allRAMTypeBtn = document.querySelectorAll("#ram-type-choose .btns")
 // to show ram cap btn
 const showRamCapSec = document.getElementById("ram-capacity-choose")
 
+const allRAMSpeedCard = document.querySelectorAll("#ram-speed-choose .card")
+
+const allRAMCapCard = document.querySelectorAll("#ram-capacity-choose .card")
+
 allRAMTypeBtn.forEach((btn) => {
 
     btn.addEventListener("click" , (event) => {
+
+        showRamSpeedSec.classList.remove("active")
+        showRamChanelSec.classList.remove("active")
 
         if(showRamCapSec.classList.contains("active")){
         
@@ -1624,6 +1788,58 @@ allRAMTypeBtn.forEach((btn) => {
         } else {
             showRamCapSec.classList.toggle("active")
         }
+
+        if(event.target.id === "ramDDR4Btn"){
+            allRAMTypeBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMTypeBtn[0].classList.add("active")
+
+            for(let i = 0; i < 2 ; i ++){
+                allRAMSpeedCard[i].classList.add("active")
+            }
+            for(let i = 2; i < allRAMSpeedCard.length ; i ++){
+                allRAMSpeedCard[i].classList.remove("active")
+            }
+
+            for(let i = 0; i < 3 ; i ++){
+                allRAMCapCard[i].classList.add("active")
+            }
+            for(let i = 3; i < allRAMCapCard.length ; i ++){
+                allRAMCapCard[i].classList.remove("active")
+            }
+
+        }
+
+        if(event.target.id === "ramDDR5Btn"){
+            allRAMTypeBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMTypeBtn[1].classList.add("active")
+
+            for(let i = 0; i < 2 ; i ++){
+                allRAMSpeedCard[i].classList.remove("active")
+            }
+            for(let i = 2; i < allRAMSpeedCard.length ; i ++){
+                allRAMSpeedCard[i].classList.add("active")
+            }
+
+            for(let i = 0; i < allRAMCapCard.length ; i ++){
+                allRAMCapCard[i].classList.add("active")
+            }
+        }
+
+        allRAMSpeedBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
+
+        allRAMChanelBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
+
+        allRAMCapBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
 
     })
 
@@ -1639,6 +1855,8 @@ allRAMCapBtn.forEach((btn) => {
 
     btn.addEventListener("click" , (event) => {
 
+        showRamSpeedSec.classList.remove("active")
+
         if(showRamChanelSec.classList.contains("active")){
         
             showRamChanelSec.classList.toggle("active")
@@ -1649,6 +1867,42 @@ allRAMCapBtn.forEach((btn) => {
         } else {
             showRamChanelSec.classList.toggle("active")
         }
+
+        if(event.target.id === "ramCap8Btn"){
+            allRAMCapBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMCapBtn[0].classList.add("active")
+        }
+
+        if(event.target.id === "ramCap16Btn"){
+            allRAMCapBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMCapBtn[1].classList.add("active")
+        }
+
+        if(event.target.id === "ramCap32Btn"){
+            allRAMCapBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMCapBtn[2].classList.add("active")
+        }
+
+        if(event.target.id === "ramCap64Btn"){
+            allRAMCapBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMCapBtn[3].classList.add("active")
+        }
+
+        allRAMSpeedBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
+
+        allRAMChanelBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
 
     })
 
@@ -1673,6 +1927,70 @@ allRAMChanelBtn.forEach((btn) => {
             }, 100);
         } else {
             showRamSpeedSec.classList.toggle("active")
+        }
+
+        if(event.target.id === "ramSingleBtn"){
+            allRAMChanelBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMChanelBtn[0].classList.add("active")
+        }
+
+        if(event.target.id === "ramDualBtn"){
+            allRAMChanelBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMChanelBtn[1].classList.add("active")
+        }
+
+        allRAMSpeedBtn.forEach((deact) => {
+            deact.classList.remove("active")
+        })
+
+    })
+
+})
+
+// taking all RAM speed btns
+const allRAMSpeedBtn = document.querySelectorAll("#ram-speed-choose .btns")
+
+allRAMSpeedBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(event.target.id === "ramSpd3200Btn"){
+            allRAMSpeedBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMSpeedBtn[0].classList.add("active")
+        }
+
+        if(event.target.id === "ramSpd3600Btn"){
+            allRAMSpeedBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMSpeedBtn[1].classList.add("active")
+        }
+
+        if(event.target.id === "ramSpd5200Btn"){
+            allRAMSpeedBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMSpeedBtn[2].classList.add("active")
+        }
+
+        if(event.target.id === "ramSpd6000Btn"){
+            allRAMSpeedBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMSpeedBtn[3].classList.add("active")
+        }
+
+        if(event.target.id === "ramSpd6400Btn"){
+            allRAMSpeedBtn.forEach((deact) => {
+                deact.classList.remove("active")
+            })
+            allRAMSpeedBtn[4].classList.add("active")
         }
 
     })
@@ -1725,6 +2043,189 @@ allStorGenBtn.forEach((btn) => {
             }, 100);
         } else {
             showStorSpaceSec.classList.toggle("active")
+        }
+
+    })
+
+})
+
+
+
+// taking intel  core suffix btns btns
+const allintelSuffixBtn = document.querySelectorAll("#suffix-choose .btns")
+
+
+allintelSuffixBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(event.target.id === "ksuffixBtn"){
+            allintelSuffixBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allintelSuffixBtn[0].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "fsuffixBtn"){
+            allintelSuffixBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allintelSuffixBtn[1].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "kfsuffixBtn"){
+            allintelSuffixBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allintelSuffixBtn[2].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "kssuffixBtn"){
+            allintelSuffixBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allintelSuffixBtn[3].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "tsuffixBtn"){
+            allintelSuffixBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allintelSuffixBtn[4].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "nosuffixBtn"){
+            allintelSuffixBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allintelSuffixBtn[5].classList.add("active")
+            })
+        }
+
+    })
+
+})
+
+// taking intel ultra  suffix btns btns
+const allintelultraSuffixBtn = document.querySelectorAll("#ultra-suffix-choose .btns")
+
+
+allintelultraSuffixBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(event.target.id === "uksuffixBtn"){
+            allintelultraSuffixBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allintelultraSuffixBtn[0].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "ufsuffixBtn"){
+            allintelultraSuffixBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allintelultraSuffixBtn[1].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "ukfsuffixBtn"){
+            allintelultraSuffixBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allintelultraSuffixBtn[2].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "unosuffixBtn"){
+            allintelultraSuffixBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allintelultraSuffixBtn[3].classList.add("active")
+            })
+        }
+
+    })
+
+})
+
+// taking gpu vram btns
+const allNviVramBtn = document.querySelectorAll("#nvidia-Vram-choose .btns")
+
+
+allNviVramBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(event.target.id === "nvidiaVram4Btn"){
+            allNviVramBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allNviVramBtn[0].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "nvidiaVram6Btn"){
+            allNviVramBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allNviVramBtn[1].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "nvidiaVram8Btn"){
+            allNviVramBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allNviVramBtn[2].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "nvidiaVram12Btn"){
+            allNviVramBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allNviVramBtn[3].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "nvidiaVram16Btn"){
+            allNviVramBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allNviVramBtn[4].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "nvidiaVram24Btn"){
+            allNviVramBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allNviVramBtn[5].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "nvidiaVram32Btn"){
+            allNviVramBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                 allNviVramBtn[6].classList.add("active")
+            })
+        }
+
+    })
+
+})
+
+// taking mother storage choose btns
+const allMothStorBtn = document.querySelectorAll("#moth-SSD-choose .btns")
+
+
+allMothStorBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(event.target.id === "mothSATABtn"){
+            allMothStorBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothStorBtn[0].classList.add("active")
+            })
+        }
+
+        if(event.target.id === "mothNVMEBtn"){
+            allMothStorBtn.forEach((deact) => {
+                deact.classList.remove("active")
+                allMothStorBtn[1].classList.add("active")
+            })
         }
 
     })
