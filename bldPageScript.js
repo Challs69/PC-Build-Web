@@ -1501,3 +1501,232 @@ allGTXMNBtn.forEach((Btn) => {
     })
 })
 
+// taking all socket btns
+const allMothSokBtn = document.querySelectorAll("#moth-socket-choose .btns")
+
+// to show chipset sec
+
+const showChipSec = document.getElementById("moth-chipset-choose")
+
+allMothSokBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(showChipSec.classList.contains("active")){
+        
+            showChipSec.classList.toggle("active")
+        
+            setTimeout(() => {
+                showChipSec.classList.toggle("active")
+            }, 100);
+        } else {
+            showChipSec.classList.toggle("active")
+        }
+
+    })
+
+})
+
+// taking all chipset btns
+const allMothChipBtn = document.querySelectorAll("#moth-chipset-choose .btns")
+
+// to show form fact
+const showFormSec = document.getElementById("moth-form-choose")
+
+allMothChipBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(showFormSec.classList.contains("active")){
+        
+            showFormSec.classList.toggle("active")
+        
+            setTimeout(() => {
+                showFormSec.classList.toggle("active")
+            }, 100);
+        } else {
+            showFormSec.classList.toggle("active")
+        }
+
+    })
+
+})
+
+// taking all form fact btns
+const allMothFormBtn = document.querySelectorAll("#moth-form-choose .btns")
+
+// to show form fact
+const showMothRAMSec = document.getElementById("moth-RAM-choose")
+
+allMothFormBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(showMothRAMSec.classList.contains("active")){
+        
+            showMothRAMSec.classList.toggle("active")
+        
+            setTimeout(() => {
+                showMothRAMSec.classList.toggle("active")
+            }, 100);
+        } else {
+            showMothRAMSec.classList.toggle("active")
+        }
+
+    })
+
+})
+
+// taking all RAM btns
+const allMothRAMBtn = document.querySelectorAll("#moth-RAM-choose .btns")
+
+// to show form fact
+const showMothSSDSec = document.getElementById("moth-SSD-choose")
+
+allMothRAMBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(showMothSSDSec.classList.contains("active")){
+        
+            showMothSSDSec.classList.toggle("active")
+        
+            setTimeout(() => {
+                showMothSSDSec.classList.toggle("active")
+            }, 100);
+        } else {
+            showMothSSDSec.classList.toggle("active")
+        }
+
+    })
+
+})
+
+// ram sec
+
+// taking all RAM types btns
+const allRAMTypeBtn = document.querySelectorAll("#ram-type-choose .btns")
+
+// to show ram cap btn
+const showRamCapSec = document.getElementById("ram-capacity-choose")
+
+allRAMTypeBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(showRamCapSec.classList.contains("active")){
+        
+            showRamCapSec.classList.toggle("active")
+        
+            setTimeout(() => {
+                showRamCapSec.classList.toggle("active")
+            }, 100);
+        } else {
+            showRamCapSec.classList.toggle("active")
+        }
+
+    })
+
+})
+
+// taking all RAM cap btns
+const allRAMCapBtn = document.querySelectorAll("#ram-capacity-choose .btns")
+
+// to show ram channel sec
+const showRamChanelSec = document.getElementById("ram-channel-choose")
+
+allRAMCapBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(showRamChanelSec.classList.contains("active")){
+        
+            showRamChanelSec.classList.toggle("active")
+        
+            setTimeout(() => {
+                showRamChanelSec.classList.toggle("active")
+            }, 100);
+        } else {
+            showRamChanelSec.classList.toggle("active")
+        }
+
+    })
+
+})
+
+// taking all RAM Chanel btns
+const allRAMChanelBtn = document.querySelectorAll("#ram-channel-choose .btns")
+
+// to show form fact
+const showRamSpeedSec = document.getElementById("ram-speed-choose")
+
+allRAMChanelBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(showRamSpeedSec.classList.contains("active")){
+        
+            showRamSpeedSec.classList.toggle("active")
+        
+            setTimeout(() => {
+                showRamSpeedSec.classList.toggle("active")
+            }, 100);
+        } else {
+            showRamSpeedSec.classList.toggle("active")
+        }
+
+    })
+
+})
+
+// storage sec
+
+// taking all storage type btns
+const allStorTypeBtn = document.querySelectorAll("#storage-type-choose .btns")
+
+// to show inter/speed
+const showStorGenSec = document.getElementById("storage-gen-choose")
+
+allStorTypeBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(showStorGenSec.classList.contains("active")){
+        
+            showStorGenSec.classList.toggle("active")
+        
+            setTimeout(() => {
+                showStorGenSec.classList.toggle("active")
+            }, 100);
+        } else {
+            showStorGenSec.classList.toggle("active")
+        }
+
+    })
+
+})
+
+// taking all storage gen type btns
+const allStorGenBtn = document.querySelectorAll("#storage-gen-choose .btns")
+
+// to show space sec
+const showStorSpaceSec = document.getElementById("storage-capacity-choose")
+
+allStorGenBtn.forEach((btn) => {
+
+    btn.addEventListener("click" , (event) => {
+
+        if(showStorSpaceSec.classList.contains("active")){
+        
+            showStorSpaceSec.classList.toggle("active")
+        
+            setTimeout(() => {
+                showStorSpaceSec.classList.toggle("active")
+            }, 100);
+        } else {
+            showStorSpaceSec.classList.toggle("active")
+        }
+
+    })
+
+})
